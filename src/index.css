@@ -1,0 +1,365 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* helo.ai Design System - Based on Brand Guidelines */
+
+@layer base {
+  :root {
+    /* Brand Colors */
+    --brand: 355 85% 52%; /* #ED1C34 - helo.ai red */
+    --brand-hover: 355 85% 46%;
+    --brand-light: 355 85% 95%; /* Light brand tint */
+    
+    /* Core Colors */
+    --background: 200 14% 97%; /* #F7F8F8 */
+    --foreground: 220 47% 11%; /* #101828 */
+    
+    --card: 0 0% 100%; /* #FFFFFF */
+    --card-foreground: 220 47% 11%;
+    
+    --popover: 0 0% 100%;
+    --popover-foreground: 220 47% 11%;
+    
+    --primary: 355 85% 52%; /* Brand red */
+    --primary-foreground: 0 0% 100%;
+    
+    --secondary: 220 14% 96%; /* #EAECF0 */
+    --secondary-foreground: 220 47% 11%;
+    
+    --muted: 220 14% 96%;
+    --muted-foreground: 218 16% 46%; /* #667085 */
+    
+    --accent: 355 85% 95%;
+    --accent-foreground: 355 85% 52%;
+    
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 100%;
+    
+    --border: 220 17% 93%; /* #EAECF0 */
+    --input: 220 17% 93%;
+    --ring: 355 85% 52%;
+    
+    --radius: 0.75rem; /* 12px */
+    --radius-lg: 0.875rem; /* 14px */
+    
+    /* Sidebar specific */
+    --sidebar-background: 0 0% 100%;
+    --sidebar-foreground: 220 47% 11%;
+    --sidebar-primary: 355 85% 52%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 355 85% 95%;
+    --sidebar-accent-foreground: 355 85% 52%;
+    --sidebar-border: 220 17% 93%;
+    --sidebar-ring: 355 85% 52%;
+    --sidebar-muted: 218 16% 46%;
+    
+    /* Shadows */
+    --shadow-sm: 0 1px 2px 0 hsl(220 47% 11% / 0.05);
+    --shadow: 0 6px 18px hsl(220 47% 11% / 0.08);
+    --shadow-lg: 0 10px 30px hsl(220 47% 11% / 0.12);
+    
+    /* Product label colors */
+    --label-product: 355 85% 52%;
+    --label-product-bg: 355 85% 97%;
+    --label-product-border: 355 85% 75%;
+    
+    /* Global label colors */
+    --label-global: 220 47% 11%;
+    --label-global-bg: 220 47% 11% / 0.04;
+    --label-global-border: 220 47% 11% / 0.18;
+    
+    /* AI Brand Colors - Brand Blue */
+    --ai-brand: 197 82% 66%; /* #62BEEE */
+    --ai-brand-light: 197 82% 92%;
+    
+    /* Semantic Colors - Success */
+    --semantic-success-bg: 135 89% 92%; /* #D8FBE1 */
+    --semantic-success-border: 135 73% 72%; /* #84EB9F */
+    --semantic-success-text: 145 73% 22%; /* #0F622C */
+    
+    /* Semantic Colors - Warning */
+    --semantic-warning-bg: 35 95% 90%; /* #FDEBCC */
+    --semantic-warning-border: 35 97% 68%; /* #FDBA5E */
+    --semantic-warning-text: 10 67% 33%; /* #932E1A */
+    
+    /* Simplified Semantic Aliases */
+    --success: 135 89% 92%;
+    --success-foreground: 145 73% 22%;
+    --warning: 35 95% 90%;
+    --warning-foreground: 10 67% 33%;
+    --info: 201 85% 92%;
+    --info-foreground: 213 66% 39%;
+    
+    /* Semantic Colors - Info */
+    --semantic-info-bg: 201 85% 92%; /* #DCEFFB */
+    --semantic-info-border: 197 83% 78%; /* #95D5F5 */
+    --semantic-info-text: 213 66% 39%; /* #225AA3 */
+  }
+
+  .dark {
+    --background: 222 47% 4%;
+    --foreground: 210 40% 98%;
+    
+    --card: 222 47% 7%;
+    --card-foreground: 210 40% 98%;
+    
+    --popover: 222 47% 7%;
+    --popover-foreground: 210 40% 98%;
+    
+    --primary: 355 85% 52%;
+    --primary-foreground: 0 0% 100%;
+    
+    --secondary: 217 33% 17%;
+    --secondary-foreground: 210 40% 98%;
+    
+    --muted: 217 33% 17%;
+    --muted-foreground: 215 20% 65%;
+    
+    --accent: 355 85% 20%;
+    --accent-foreground: 355 85% 75%;
+    
+    --destructive: 0 63% 31%;
+    --destructive-foreground: 210 40% 98%;
+    
+    --border: 217 33% 17%;
+    --input: 217 33% 17%;
+    --ring: 355 85% 52%;
+    
+    --sidebar-background: 222 47% 6%;
+    --sidebar-foreground: 210 40% 98%;
+    --sidebar-primary: 355 85% 52%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 355 85% 15%;
+    --sidebar-accent-foreground: 355 85% 75%;
+    --sidebar-border: 217 33% 17%;
+    --sidebar-ring: 355 85% 52%;
+    --sidebar-muted: 215 20% 65%;
+    
+    /* AI Brand Colors - Dark Mode */
+    --ai-brand: 197 82% 66%;
+    --ai-brand-light: 197 82% 25%;
+    
+    /* Semantic Colors - Success (Dark Mode) */
+    --semantic-success-bg: 145 40% 15%;
+    --semantic-success-border: 135 50% 35%;
+    --semantic-success-text: 135 60% 70%;
+    
+    /* Semantic Colors - Warning (Dark Mode) */
+    --semantic-warning-bg: 35 40% 15%;
+    --semantic-warning-border: 35 50% 40%;
+    --semantic-warning-text: 35 80% 70%;
+    
+    /* Semantic Colors - Info (Dark Mode) */
+    --semantic-info-bg: 201 40% 15%;
+    --semantic-info-border: 197 50% 40%;
+    --semantic-info-text: 197 70% 70%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  
+  body {
+    @apply bg-background text-foreground font-sans antialiased;
+  }
+  
+  html {
+    font-family: 'Inter', ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  }
+}
+
+@layer components {
+  /* Sidebar container */
+  .sidebar {
+    @apply w-[280px] bg-sidebar border-r border-sidebar-border h-screen sticky top-0 flex flex-col;
+    transition: width 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+  }
+  
+  .sidebar-collapsed {
+    @apply w-[68px];
+  }
+  
+  /* Sidebar header */
+  .sidebar-header {
+    @apply flex items-center justify-between px-4 py-4 border-b border-border;
+  }
+  
+  .collapse-toggle {
+    @apply p-1.5 rounded-lg text-muted-foreground hover:text-foreground hover:bg-secondary transition-colors;
+  }
+  
+  /* Search styles */
+  .sidebar-search {
+    @apply px-3 py-3;
+  }
+  
+  .search-wrapper {
+    @apply relative flex items-center;
+  }
+  
+  .search-wrapper .search-icon {
+    @apply absolute left-3 w-4 h-4 text-muted-foreground pointer-events-none;
+  }
+  
+  .search-wrapper .search-input {
+    @apply w-full pl-9 pr-10 py-2 text-sm bg-secondary/50 border border-transparent rounded-lg outline-none transition-all;
+    @apply placeholder:text-muted-foreground;
+  }
+  
+  .search-wrapper .search-input:focus {
+    @apply bg-card border-primary/30;
+    box-shadow: 0 0 0 3px hsl(var(--primary) / 0.1);
+  }
+  
+  .search-wrapper.focused .search-icon {
+    @apply text-primary;
+  }
+  
+  .search-clear {
+    @apply absolute right-3 p-0.5 text-muted-foreground hover:text-foreground transition-colors;
+  }
+  
+  .search-kbd {
+    @apply absolute right-3 px-1.5 py-0.5 text-[10px] font-medium text-muted-foreground bg-secondary rounded border border-border;
+  }
+  
+  /* Navigation zones */
+  .sidebar-content {
+    @apply flex-1 overflow-auto px-2 py-2;
+  }
+  
+  .nav-zone {
+    @apply mb-2;
+  }
+  
+  .zone-header {
+    @apply px-3 py-2 text-[11px] font-semibold text-muted-foreground uppercase tracking-wider;
+  }
+  
+  .zone-content {
+    @apply space-y-0.5;
+  }
+  
+  /* Nav item styles */
+  .nav-item {
+    @apply relative flex items-center gap-2.5 px-3 py-2 rounded-lg cursor-pointer select-none transition-all duration-150;
+  }
+  
+  .nav-item-top {
+    @apply py-2.5;
+  }
+  
+  .nav-item:hover {
+    @apply bg-secondary/80;
+  }
+  
+  .nav-item.active {
+    @apply bg-primary/10;
+  }
+  
+  .nav-item.active::before {
+    content: '';
+    @apply absolute left-0 top-1/2 -translate-y-1/2 w-[3px] h-5 rounded-r-full;
+    background: hsl(var(--primary));
+  }
+  
+  .nav-item.active:hover {
+    @apply bg-primary/15;
+  }
+  
+  /* Collapsed nav item */
+  .nav-item-collapsed {
+    @apply flex items-center justify-center w-10 h-10 mx-auto my-1 rounded-lg cursor-pointer text-muted-foreground transition-all duration-150;
+  }
+  
+  .nav-item-collapsed:hover {
+    @apply bg-secondary text-foreground;
+  }
+  
+  .nav-item-collapsed.active {
+    @apply bg-primary/10 text-primary;
+  }
+  
+  /* Label badges */
+  .label-badge {
+    @apply text-[10px] px-1.5 py-0.5 rounded-md font-medium whitespace-nowrap;
+  }
+  
+  .label-badge-product {
+    @apply text-primary bg-primary/10;
+  }
+  
+  .label-badge-global {
+    @apply text-muted-foreground bg-secondary;
+  }
+  
+  /* Tree connector lines */
+  .tree-children-root {
+    @apply ml-[18px] pl-3 mt-0.5;
+    border-left: 1px solid hsl(var(--border));
+  }
+  
+  .tree-children {
+    @apply ml-[18px] pl-3 mt-0.5;
+    border-left: 1px solid hsl(var(--border));
+  }
+  
+  /* Footer */
+  .sidebar-footer {
+    @apply px-2 pb-3;
+  }
+  
+  .footer-divider {
+    @apply h-px bg-border mx-2 mb-2;
+  }
+  
+  .user-profile {
+    @apply flex items-center gap-3 px-3 py-2.5 mt-2 rounded-lg bg-secondary/50;
+  }
+  
+  .user-avatar {
+    @apply w-8 h-8 rounded-full bg-primary/10 text-primary flex items-center justify-center flex-shrink-0;
+  }
+  
+  .user-info {
+    @apply flex flex-col min-w-0;
+  }
+  
+  .user-name {
+    @apply text-sm font-medium text-foreground truncate;
+  }
+  
+  .user-email {
+    @apply text-xs text-muted-foreground truncate;
+  }
+  
+  /* Pill badge */
+  .pill-badge {
+    background: hsl(var(--brand) / 0.08);
+    color: hsl(var(--brand));
+    border: 1px solid hsl(var(--brand) / 0.22);
+    @apply rounded-full px-2.5 py-1.5 text-xs font-semibold;
+  }
+  
+  /* Card with shadow */
+  .helo-card {
+    @apply bg-card border border-border rounded-[14px] p-4;
+    box-shadow: var(--shadow);
+  }
+
+  /* Logout styling */
+  .nav-item[data-logout="true"]:hover {
+    @apply text-destructive bg-destructive/10;
+  }
+}
+
+@layer utilities {
+  .font-mono {
+    font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+  }
+}
